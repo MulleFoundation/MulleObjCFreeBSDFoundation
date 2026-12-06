@@ -27,7 +27,6 @@
       "src/reflect/_MulleObjCFreeBSDFoundation-provide.h"
    ],
    "dependencies" : {
-      "MulleFoundation/MulleObjCBSDFoundation": "*",
-      "MulleFoundation/MulleObjCPosixFoundation": "*"
+      "MulleFoundation/MulleObjCBSDFoundation": "*"
    }
 }
