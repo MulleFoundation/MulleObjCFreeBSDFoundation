@@ -27,7 +27,7 @@ else()
 endif()
 
 #
-# Generated from sourcetree: ADB97C10-AB3A-43BE-A0AB-299B8DB1B2CA;MulleObjCBSDFoundation;no-header,no-singlephase;
+# Generated from sourcetree: ADB97C10-AB3A-43BE-A0AB-299B8DB1B2CA;MulleObjCBSDFoundation;no-header,no-require-link,no-singlephase;
 # Disable with : `mulle-sourcetree mark MulleObjCBSDFoundation no-link`
 # Disable for this platform: `mulle-sourcetree mark MulleObjCBSDFoundation no-cmake-platform-${MULLE_UNAME}`
 # Disable for a sdk: `mulle-sourcetree mark MulleObjCBSDFoundation no-cmake-sdk-<name>`
@@ -127,11 +127,7 @@ else()
             endforeach()
          endif()
    else()
-      # Disable with: `mulle-sourcetree mark MulleObjCBSDFoundation no-require-link`
-      message( SEND_ERROR "MULLE_OBJC_BSD_FOUNDATION_LIBRARY was not found in ${MULLE_PREFERRED_LIBRARY_PREFIX}MulleObjCBSDFoundation${CMAKE_DEBUG_POSTFIX}${MULLE_PREFERRED_LIBRARY_SUFFIX}
-${MULLE_PREFERRED_LIBRARY_PREFIX}MulleObjCBSDFoundation${MULLE_PREFERRED_LIBRARY_SUFFIX}
-${MULLE_FALLBACK_LIBRARY_PREFIX}MulleObjCBSDFoundation${CMAKE_DEBUG_POSTFIX}${MULLE_FALLBACK_LIBRARY_SUFFIX}
-${MULLE_FALLBACK_LIBRARY_PREFIX}MulleObjCBSDFoundation${MULLE_FALLBACK_LIBRARY_SUFFIX}
-MulleObjCBSDFoundation")
+      # Enable with: `mulle-sourcetree mark MulleObjCBSDFoundation require-link`
+      message( STATUS "MULLE_OBJC_BSD_FOUNDATION_LIBRARY is missing but it is marked as \"no-require-link\"")
    endif()
 endif()
